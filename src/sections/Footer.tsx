@@ -12,6 +12,7 @@ export function Footer() {
         <a href={FACEBOOK_PAGE_URL}>Kupéen på Facebook</a>
         <a href={INSTAGRAM_URL}>Kupéen på Instagram</a>
         <a href="/privatliv">Privatlivspolitik</a>
+        <a href="/om-hjemmesiden">Om hjemmesiden</a>
       </div>
     </footer>
   );

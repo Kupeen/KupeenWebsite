@@ -6,6 +6,9 @@ export const FACEBOOK_PAGE_URL = "https://www.facebook.com/profile.php?id=100088
 export const INSTAGRAM_URL = "https://www.instagram.com/kupeenskorping/";
 export const CONTACT_EMAIL = "kulturrebild@gmail.com";
 export const ADDRESS = { street: "Sverriggårdsvej 3", zip: "9520", town: "Skørping" };
+/** Who built the site, named on /om-hjemmesiden. */
+export const DEVELOPER = { name: "Adrian Herskind", email: "adrian.herskind@gmail.com" };
+export const SOURCE_CODE_URL = "https://github.com/Kupeen/KupeenWebsite";
 
 /**
  * The page's sections in order, each with its own colour; the photo section only shows with photos. The volunteers
